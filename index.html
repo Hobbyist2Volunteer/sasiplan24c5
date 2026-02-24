@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>องค์ประกอบที่ 5 : หน่วยการจัดการเรียนรู้</title>
+
+<style>
+:root{
+  --bg1:#031a14;
+  --bg2:#063d2e;
+  --accent:#00ffc8;
+  --text:#ffffff;
+  --card:rgba(255,255,255,0.06);
+  --baseFont:16px;
+}
+body{
+  margin:0;
+  font-family:Tahoma, sans-serif;
+  font-size:var(--baseFont);
+  background:linear-gradient(135deg,var(--bg1),var(--bg2));
+  color:var(--text);
+}
+header{
+  padding:20px;
+  text-align:center;
+  background:rgba(0,0,0,0.3);
+  border-bottom:1px solid rgba(255,255,255,0.2);
+}
+h1,h2,h3{margin:5px 0;}
+.container{
+  max-width:1100px;
+  margin:auto;
+  padding:20px;
+}
+.card{
+  background:var(--card);
+  padding:20px;
+  margin-bottom:20px;
+  border-radius:12px;
+  box-shadow:0 0 20px rgba(0,255,200,0.2);
+}
+details{
+  margin-top:10px;
+  background:rgba(0,0,0,0.2);
+  padding:10px;
+  border-radius:10px;
+}
+summary{
+  cursor:pointer;
+  font-weight:bold;
+  color:var(--accent);
+}
+button{
+  padding:6px 12px;
+  margin:5px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+  background:var(--accent);
+  color:black;
+  font-weight:bold;
+}
+table{
+  width:100%;
+  border-collapse:collapse;
+}
+th,td{
+  padding:8px;
+  border:1px solid rgba(255,255,255,0.2);
+}
+th{
+  background:rgba(0,255,200,0.2);
+}
+.control-bar{
+  text-align:center;
+  margin-bottom:15px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>องค์ประกอบที่ 5 : หน่วยการจัดการเรียนรู้</h1>
+<h3>รายวิชา ว23102 วิทยาศาสตร์ ชั้นมัธยมศึกษาปีที่ 3</h3>
+<h3>ภาคเรียนที่ 2 ปีการศึกษา 2568</h3>
+<h3>โรงเรียนพระปริยัติธรรมแผนกสามัญศึกษา เขต 1</h3>
+<h3>เวลาเรียนรวม 60 ชั่วโมง</h3>
+</header>
+
+<div class="container">
+
+<div class="control-bar">
+<button onclick="changeFont(1)">+</button>
+<button onclick="changeFont(-1)">−</button>
+<button onclick="openAll()">เปิดทั้งหมด</button>
+<button onclick="closeAll()">ปิดทั้งหมด</button>
+</div>
+
+<div class="card">
+<h2>🔷 ภาพรวมโครงสร้างหน่วย</h2>
+
+<table>
+<tr>
+<th>หน่วย</th><th>เวลา</th><th>คะแนนระหว่างเรียน</th><th>มาตรฐาน</th>
+</tr>
+<tr>
+<td>หน่วย 5 ไฟฟ้าและอิเล็กทรอนิกส์</td>
+<td>15 ชม.</td>
+<td>15</td>
+<td>ว 2.3</td>
+</tr>
+<tr>
+<td>หน่วย 6 คลื่น</td>
+<td>12 ชม.</td>
+<td>10</td>
+<td>ว 2.3</td>
+</tr>
+<tr>
+<td>หน่วย 7 แสงและการมองเห็น</td>
+<td>18 ชม.</td>
+<td>15</td>
+<td>ว 2.3</td>
+</tr>
+<tr>
+<td>หน่วย 8 ระบบสุริยะและเทคโนโลยีอวกาศ</td>
+<td>9 ชม.</td>
+<td>5</td>
+<td>ว 3.1</td>
+</tr>
+<tr>
+<td>หน่วยย่อย STEM Project</td>
+<td>6 ชม.</td>
+<td>(บูรณาการในหน่วยเดิม)</td>
+<td>ว 2.3 / ว 3.1</td>
+</tr>
+<tr>
+<th>รวม</th>
+<th>60 ชม.</th>
+<th>45 คะแนนระหว่างเรียน</th>
+<th>—</th>
+</tr>
+</table>
+
+<p>
+✔ สอดคล้ององค์ประกอบที่ 4<br>
+✔ เวลา 60 ชั่วโมงครบถ้วน<br>
+✔ คะแนนรวมสอดคล้อง (ระหว่างเรียน 50 / กลางภาค 20 / ปลายภาค 25 / คุณลักษณะ 5 = 100)
+</p>
+
+</div>
+
+<!-- หน่วย 5 -->
+<div class="card">
+<h2>🔵 หน่วยที่ 5 : ไฟฟ้าและอิเล็กทรอนิกส์ (15 ชม.)</h2>
+<details>
+<summary>ดูรายละเอียด</summary>
+
+<p><b>มาตรฐาน:</b> ว 2.3</p>
+
+<p><b>จุดประสงค์ (KPA)</b></p>
+<ul>
+<li>K: อธิบาย V=IR และพลังงานไฟฟ้าได้</li>
+<li>P: คำนวณกฎของโอห์มได้ วิเคราะห์ค่าไฟได้</li>
+<li>A: ตระหนักความปลอดภัยและการประหยัดพลังงาน</li>
+</ul>
+
+<p><b>กระบวนการสอน:</b> Inquiry + STEM วิเคราะห์ค่าไฟจริง</p>
+
+<p><b>คะแนน:</b> 15 คะแนน</p>
+
+</details>
+</div>
+
+<!-- หน่วย 6 -->
+<div class="card">
+<h2>🔵 หน่วยที่ 6 : คลื่น (12 ชม.)</h2>
+<details>
+<summary>ดูรายละเอียด</summary>
+
+<p><b>มาตรฐาน:</b> ว 2.3</p>
+<p><b>จุดเน้น:</b> v=fλ อ่านกราฟ วิเคราะห์สเปกตรัม</p>
+<p><b>คะแนน:</b> 10 คะแนน</p>
+
+</details>
+</div>
+
+<!-- หน่วย 7 -->
+<div class="card">
+<h2>🔵 หน่วยที่ 7 : แสงและการมองเห็น (18 ชม.)</h2>
+<details>
+<summary>ดูรายละเอียด</summary>
+
+<p><b>แบ่ง 2 แผน</b></p>
+<ul>
+<li>7.1 เลนส์ (10 ชม.)</li>
+<li>7.2 สุขภาพสายตา (8 ชม.)</li>
+</ul>
+
+<p>เชื่อม STEM “กล้องดูดาวอย่างง่าย”</p>
+<p><b>คะแนน:</b> 15 คะแนน</p>
+
+</details>
+</div>
+
+<!-- หน่วย 8 -->
+<div class="card">
+<h2>🔵 หน่วยที่ 8 : ระบบสุริยะและเทคโนโลยีอวกาศ (9 ชม.)</h2>
+<details>
+<summary>ดูรายละเอียด</summary>
+
+<p><b>มาตรฐาน:</b> ว 3.1</p>
+<p>แบ่งแผน 8.1 (ฤดูกาล) 5 ชม. / 8.2 (GPS) 4 ชม.</p>
+<p><b>คะแนน:</b> 5 คะแนน</p>
+
+</details>
+</div>
+
+<!-- STEM -->
+<div class="card">
+<h2>🔶 หน่วยย่อย STEM Integrated Project (6 ชม.)</h2>
+<details>
+<summary>ดูรายละเอียด</summary>
+
+<p>บูรณาการหน่วย 5–8</p>
+<p>ใช้ Engineering Design Process</p>
+<p>ไม่เพิ่มคะแนนรวม (บูรณาการในหน่วยเดิม)</p>
+
+</details>
+</div>
+
+<div class="card">
+<h2>🔷 สรุปเชิงโครงสร้าง</h2>
+
+<table>
+<tr><th>รายการ</th><th>จำนวน</th></tr>
+<tr><td>หน่วยหลัก</td><td>4 หน่วย</td></tr>
+<tr><td>หน่วย STEM</td><td>1 หน่วยย่อย</td></tr>
+<tr><td>เวลาเรียนรวม</td><td>60 ชั่วโมง</td></tr>
+<tr><td>คะแนนระหว่างเรียน</td><td>50 คะแนน</td></tr>
+<tr><td>สอบกลางภาค</td><td>20 คะแนน</td></tr>
+<tr><td>สอบปลายภาค</td><td>25 คะแนน</td></tr>
+<tr><td>คุณลักษณะ</td><td>5 คะแนน</td></tr>
+<tr><th>รวมทั้งหมด</th><th>100 คะแนน</th></tr>
+</table>
+
+</div>
+
+</div>
+
+<script>
+function changeFont(val){
+ let current=parseInt(getComputedStyle(document.documentElement).getPropertyValue('--baseFont'));
+ document.documentElement.style.setProperty('--baseFont',(current+val)+'px');
+}
+function openAll(){
+ document.querySelectorAll("details").forEach(d=>d.open=true);
+}
+function closeAll(){
+ document.querySelectorAll("details").forEach(d=>d.open=false);
+}
+</script>
+
+</body>
+</html>
